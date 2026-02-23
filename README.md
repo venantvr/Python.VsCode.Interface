@@ -4,5 +4,4 @@ WebSocket interface for Visual Studio Code, enabling external communication with
 
 ## Stack
 
-- Python
-- WebSocket
+[![Stack](https://skillicons.dev/icons?i=js,py&theme=dark)](https://skillicons.dev)
